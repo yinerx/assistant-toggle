@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">助理切换</string>
+    <string name="tile_label">长按电源</string>
+    <string name="tile_unknown">未知</string>
+    <string name="current_label">当前长按电源键</string>
+    <string name="current_unknown">未知</string>
+    <string name="section_order">轮换顺序</string>
+    <string name="section_permission">权限</string>
+    <string name="request_shizuku">授权 Shizuku</string>
+    <string name="save_order">保存顺序</string>
+    <string name="order_saved">顺序已保存</string>
+    <string name="tile_help">把「长按电源」加到控制中心：从屏幕顶部下拉，点编辑（铅笔），找到这个磁贴并拖上去。点一下就会按你保存的顺序轮换，没安装的会自动跳过。</string>
+</resources>

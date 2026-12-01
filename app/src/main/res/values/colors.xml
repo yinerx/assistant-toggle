@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#FF1B4FD8</color>
+    <color name="on_primary">#FFFFFFFF</color>
+    <color name="primary_container">#FFD8E3FF</color>
+    <color name="on_primary_container">#FF001A43</color>
+    <color name="icon_bg">#FF1B4FD8</color>
+</resources>
